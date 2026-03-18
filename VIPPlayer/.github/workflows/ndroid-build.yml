@@ -1,0 +1,39 @@
+name: Build Android APK
+on:
+  push:
+    branches: [ main ]  # 推送到 main 分支时触发
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:    # 允许手动触发
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: gradle
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      # 构建 Debug APK
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug
+
+      # 构建 Release APK（可选，需要签名）
+      # - name: Build Release APK
+      #   run: ./gradlew assembleRelease
+
+      # 上传构建产物（APK）
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-apk
+          path: app/build/outputs/apk/debug/*.apk
