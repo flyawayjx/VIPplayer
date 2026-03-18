@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VIP视频解析</string>
+    <string name="app_version">版本 v1.3</string>
+
+    <!-- 主界面 -->
+    <string name="input_video_url">请输入视频链接</string>
+    <string name="play">播放</string>
+    <string name="clear">清空</string>
+    <string name="player_hint">请输入视频链接并选择线路开始播放</string>
+    <string name="current_source_default">默认线路: 线路0</string>
+
+    <!-- 来源管理 -->
+    <string name="manage_sources">管理解析源</string>
+    <string name="add">添加</string>
+    <string name="add_source">添加解析源</string>
+    <string name="source_name">线路名称</string>
+    <string name="source_url">解析地址</string>
+    <string name="source_url_hint">请输入解析接口地址，例如: https://jx.xmflv.com/?url=</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="delete_confirm">确定要删除这个解析源吗？</string>
+    <string name="save">保存</string>
+
+    <!-- 设置 -->
+    <string name="settings">设置</string>
+    <string name="theme_settings">主题设置</string>
+    <string name="theme_color">主题颜色</string>
+    <string name="player_ratio">播放器比例</string>
+    <string name="play_settings">播放设置</string>
+    <string name="auto_play">自动播放</string>
+    <string name="fullscreen_play">全屏播放</string>
+    <string name="other_settings">其他设置</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="reset_settings">重置所有设置</string>
+    <string name="about">关于</string>
+    <string name="back">返回</string>
+    <string name="next">下一步</string>
+
+    <!-- 提示 -->
+    <string name="please_input_url">请输入视频链接</string>
+    <string name="playing">正在播放…</string>
+    <string name="loading">加载中…</string>
+    <string name="success">操作成功</string>
+    <string name="failed">操作失败</string>
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="reset_confirm">确定要重置所有设置吗？</string>
+    <string name="clear_cache_success">缓存已清除</string>
+    <string name="settings_reset">设置已重置</string>
+</resources>

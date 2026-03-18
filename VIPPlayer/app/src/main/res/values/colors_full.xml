@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 -->
+    <color name="primary_color">#4CAF50</color>
+    <color name="primary_dark">#388E3C</color>
+    <color name="primary_light">#C8E6C9</color>
+    <color name="accent_color">#FF9800</color>
+
+    <!-- 其他主题色 -->
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_dark">#1976D2</color>
+    <color name="orange_primary">#FF9800</color>
+    <color name="orange_dark">#F57C00</color>
+    <color name="purple_primary">#9C27B0</color>
+    <color name="purple_dark">#7B1FA2</color>
+    <color name="red_primary">#F44336</color>
+    <color name="red_dark">#D32F2F</color>
+
+    <!-- 背景色 -->
+    <color name="app_background">#C7EDCC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="player_background">#000000</color>
+
+    <!-- 文字颜色 -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="hint_text">#9E9E9E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+
+    <!-- Chip颜色 -->
+    <color name="chip_background_unchecked">#E0E0E0</color>
+    <color name="chip_background_checked">#4CAF50</color>
+    <color name="chip_text_unchecked">#212121</color>
+    <color name="chip_text_checked">#FFFFFF</color>
+    <color name="chip_stroke_unchecked">#BDBDBD</color>
+    <color name="chip_stroke_checked">#4CAF50</color>
+
+    <!-- 状态颜色 -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- 其他 -->
+    <color name="divider">#E0E0E0</color>
+    <color name="ripple">#404CAF50</color>
+</resources>
